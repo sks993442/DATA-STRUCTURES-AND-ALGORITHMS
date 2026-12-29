@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0451-sort-characters-by-frequency) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
