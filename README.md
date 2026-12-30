@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0189-rotate-array) |
+| [3099-harshad-number](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/3099-harshad-number) |
 ## Two Pointers
 |  |
 | ------- |
