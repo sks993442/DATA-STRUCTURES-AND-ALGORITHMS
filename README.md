@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0977-squares-of-a-sorted-array) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0287-find-the-duplicate-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
@@ -83,8 +85,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0287-find-the-duplicate-number) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0014-longest-common-prefix) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/sks993442/DATA-STRUCTURES-AND-ALGORITHMS/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
